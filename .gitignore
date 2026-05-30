@@ -1,0 +1,35 @@
+## .NET
+bin/
+obj/
+out/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+*.user
+*.suo
+.vs/
+artifacts/
+TestResults/
+*.coverage
+*.trx
+project.lock.json
+
+## Aspire / containers
+.aspire/
+
+## Rider / VS Code
+.idea/
+.vscode/
+
+## OS
+.DS_Store
+Thumbs.db
+
+## Secrets / local env
+*.env
+appsettings.*.local.json
+secrets.json
+
+## Claude Code local config (not part of the study material)
+.claude/
